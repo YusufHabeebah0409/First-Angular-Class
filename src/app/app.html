@@ -1,0 +1,25 @@
+<h3> Welcome to Angular, {{name}}</h3>
+<p>Welcome to level {{level}}</p>
+<button (click)="getName()">Trigger Name</button>
+<p *ngIf="check">The Current User is {{name}}</p>
+<p *ngIf="!check">The is no Current User</p>
+<div *ngFor="let item of students">
+  <li>{{item}}</li>
+</div>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users">
+      <td>{{user.name}}</td>
+      <td>{{user.age}}</td>
+    </tr>
+  </tbody>
+</table>
+
+
